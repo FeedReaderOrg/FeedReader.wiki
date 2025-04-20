@@ -1,0 +1,7 @@
+Privacy is our priority. [FeedReader.org](https://www.feedreader.org) doesn't store any unnecessary data. When you login, no matter you login with Microsoft account or Google account, only the account id which is a GUID like `b67d6d79-7353-4b53-ba91-fa96598a0ed2` will be returned to FeedReader.org. FeedReader.org will save the GUID as your identity, nothing else. No IP, no username, no display name, no email address, ... Especially this GUID is app specified. That means, if you use your Microsoft account or Google account to login another application, that application will get a different GUID. So there is no way to know who you are in the FeedReader.org side.
+
+We don't use cookie, no cookie data will be sent to FeedReader.org server. After login, FeedReader.org will send you back a token which is issued by the FeedReader.org server. For convenience, this token (not the original token you logged in with Microsoft or Google server) issued by FeedReader.org will be saved in the local browser storage which can only be accessed by FeedReader.org. With this saved token, you won't be required to login repeatedly in most of time.
+
+After you logout explicitly, this token will be cleared from the local browser storage. You need re-login next time.
+
+Currently, except the token issued by FeedReader.org, no other data will be saved in the local browser storage. 
